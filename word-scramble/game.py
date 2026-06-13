@@ -19,7 +19,7 @@ WORDS = [
     ("thunder", "the sound lightning makes"),
     ("cabinet", "a storage furniture piece"),
     ("mystery", "something unexplained or secret"),
-    ("lantern", "a portable light source"),
+    ("pebble", "a small smooth stone"),
     ("freckle", "a small skin spot"),
     ("chimney", "smoke escapes through this"),
     ("satchel", "a bag worn over the shoulder"),
